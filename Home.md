@@ -5,7 +5,7 @@ The information will be split into different sections that each go over differen
 ## The World
 - [Blocks](https://github.com/jmrapp1/TerraLegion/wiki/Blocks)
 - [Block Types](https://github.com/jmrapp1/TerraLegion/wiki/Block-Types)
-- Block Manager
+- [Block Manager](https://github.com/jmrapp1/TerraLegion/wiki/Block-Manager)
 - Block Properties
 - Walls
 - Chunks
