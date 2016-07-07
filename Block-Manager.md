@@ -1,0 +1,3 @@
+In the [Blocks section](https://github.com/jmrapp1/TerraLegion/wiki/Blocks) you may remember reading that there is only ever one instance of a block in the game at anytime for each block type. The place that these `Block` instances are created and handled are within the [BlockManager](https://github.com/jmrapp1/TerraLegion/blob/master/core/src/com/jmrapp/terralegion/game/world/block/BlockManager.java).
+
+The `BlockManager` is where you will define any blocks that can be within the game. It holds all of the blocks in `HashMap<BlockType, Block>` where the key is a `BlockType` and the value is a `Block` instance. 
