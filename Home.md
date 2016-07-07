@@ -16,7 +16,7 @@ The information will be split into different sections that each go over differen
 - The World
 - World I/O
 
-## Game Items
+## Items
 - Items & Item Categories
 - Item Types
 - Item Stacks
