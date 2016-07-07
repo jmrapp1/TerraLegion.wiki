@@ -7,7 +7,7 @@ The information will be split into different sections that each go over differen
 - [Block Types](https://github.com/jmrapp1/TerraLegion/wiki/Block-Types)
 - [Block Manager](https://github.com/jmrapp1/TerraLegion/wiki/Block-Manager)
 - [Block Properties](https://github.com/jmrapp1/TerraLegion/wiki/Block-Properties)
-- Walls
+- [Walls](https://github.com/jmrapp1/TerraLegion/wiki/Walls)
 - Chunks
 - Chunk Generators
 - The Chunk Manager
