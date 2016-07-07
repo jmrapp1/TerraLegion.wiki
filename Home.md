@@ -3,7 +3,8 @@ The wiki will go over how the code of TerraLegion is organized and how you can a
 The information will be split into different sections that each go over different components of the game and how they work. I suggest that you follow the order in which the topics are organized because each will build off of the other. As development progresses, some of the information on these components may change so be sure to refer back to the wiki when you notice large additions or changes that are made.
 
 ## The World
-- Blocks
+- [Blocks](https://github.com/jmrapp1/TerraLegion/wiki/Blocks)
+- Block Manager
 - Block Properties
 - Block Types
 - Walls
