@@ -27,8 +27,6 @@ The information will be split into different sections that each go over differen
 ## User Interfaces
 - The Screen System
 - Interface Components
-
-## User Input
 - The Game HUD
 
 ## Utilities
