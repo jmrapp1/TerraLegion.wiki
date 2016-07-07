@@ -4,9 +4,9 @@ The information will be split into different sections that each go over differen
 
 ## The World
 - [Blocks](https://github.com/jmrapp1/TerraLegion/wiki/Blocks)
+- Block Types
 - Block Manager
 - Block Properties
-- Block Types
 - Walls
 - Chunks
 - Chunk Generators
