@@ -1,1 +1,0 @@
-In the last section I mentioned that there is only ever 1 instance of a block type in the game at any time.
