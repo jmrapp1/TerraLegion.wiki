@@ -8,8 +8,8 @@ The information will be split into different sections that each go over differen
 - [Block Manager](https://github.com/jmrapp1/TerraLegion/wiki/Block-Manager)
 - [Block Properties](https://github.com/jmrapp1/TerraLegion/wiki/Block-Properties)
 - [Walls](https://github.com/jmrapp1/TerraLegion/wiki/Walls)
-- Chunks
-- Chunk Generators
+- [Chunks](https://github.com/jmrapp1/TerraLegion/wiki/Chunks)
+- Chunk Generation
 - The Chunk Manager
 - Lighting
 - The Physics Engine
